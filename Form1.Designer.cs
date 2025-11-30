@@ -2,33 +2,28 @@
 {
     partial class Form1
     {
-        /// <summary>
-        /// Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary>
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
-            {
                 components.Dispose();
-            }
             base.Dispose(disposing);
         }
 
         #region Windows Form Designer generated code
 
-        /// <summary>
-        /// Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
             this.panel1 = new System.Windows.Forms.Panel();
+            this.cmbFunc2 = new System.Windows.Forms.ComboBox();
+            this.label8 = new System.Windows.Forms.Label();
+            this.cmbFunc1 = new System.Windows.Forms.ComboBox();
+            this.label7 = new System.Windows.Forms.Label();
+            this.txtParam = new System.Windows.Forms.TextBox();
+            this.label6 = new System.Windows.Forms.Label();
+            this.cmbPlotMode = new System.Windows.Forms.ComboBox();
+            this.label9 = new System.Windows.Forms.Label();
             this.label5 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
@@ -48,6 +43,14 @@
             // panel1
             // 
             this.panel1.BackColor = System.Drawing.Color.LimeGreen;
+            this.panel1.Controls.Add(this.cmbFunc2);
+            this.panel1.Controls.Add(this.label8);
+            this.panel1.Controls.Add(this.cmbFunc1);
+            this.panel1.Controls.Add(this.label7);
+            this.panel1.Controls.Add(this.txtParam);
+            this.panel1.Controls.Add(this.label6);
+            this.panel1.Controls.Add(this.cmbPlotMode);
+            this.panel1.Controls.Add(this.label9);
             this.panel1.Controls.Add(this.label5);
             this.panel1.Controls.Add(this.label4);
             this.panel1.Controls.Add(this.label3);
@@ -64,6 +67,88 @@
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(589, 150);
             this.panel1.TabIndex = 0;
+            // 
+            // cmbFunc2
+            // 
+            this.cmbFunc2.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbFunc2.FormattingEnabled = true;
+            this.cmbFunc2.Items.AddRange(new object[] {
+            "sin(x)",
+            "cos(x)",
+            "sin(k*x)",
+            "cos(k*x)",
+            "x",
+            "x^2"});
+            this.cmbFunc2.Location = new System.Drawing.Point(317, 64);
+            this.cmbFunc2.Name = "cmbFunc2";
+            this.cmbFunc2.Size = new System.Drawing.Size(80, 21);
+            this.cmbFunc2.TabIndex = 18;
+            // 
+            // label8
+            // 
+            this.label8.AutoSize = true;
+            this.label8.Location = new System.Drawing.Point(250, 68);
+            this.label8.Name = "label8";
+            this.label8.Size = new System.Drawing.Size(60, 13);
+            this.label8.TabIndex = 17;
+            this.label8.Text = "Function 2:";
+            // 
+            // cmbFunc1
+            // 
+            this.cmbFunc1.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbFunc1.FormattingEnabled = true;
+            this.cmbFunc1.Location = new System.Drawing.Point(317, 34);
+            this.cmbFunc1.Name = "cmbFunc1";
+            this.cmbFunc1.Size = new System.Drawing.Size(80, 21);
+            this.cmbFunc1.TabIndex = 16;
+            // 
+            // label7
+            // 
+            this.label7.AutoSize = true;
+            this.label7.Location = new System.Drawing.Point(250, 38);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(60, 13);
+            this.label7.TabIndex = 15;
+            this.label7.Text = "Function 1:";
+            // 
+            // txtParam
+            // 
+            this.txtParam.Location = new System.Drawing.Point(40, 95);
+            this.txtParam.Name = "txtParam";
+            this.txtParam.Size = new System.Drawing.Size(60, 20);
+            this.txtParam.TabIndex = 14;
+            this.txtParam.Text = "1";
+            // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.Location = new System.Drawing.Point(12, 100);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(19, 13);
+            this.label6.TabIndex = 13;
+            this.label6.Text = "k=";
+            // 
+            // cmbPlotMode
+            // 
+            this.cmbPlotMode.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbPlotMode.FormattingEnabled = true;
+            this.cmbPlotMode.Items.AddRange(new object[] {
+            "Cartesian coordinates",
+            "Polar coordinates"});
+            this.cmbPlotMode.Location = new System.Drawing.Point(143, 116);
+            this.cmbPlotMode.Name = "cmbPlotMode";
+            this.cmbPlotMode.Size = new System.Drawing.Size(207, 21);
+            this.cmbPlotMode.TabIndex = 12;
+            this.cmbPlotMode.SelectedIndexChanged += new System.EventHandler(this.cmbPlotMode_SelectedIndexChanged);
+            // 
+            // label9
+            // 
+            this.label9.AutoSize = true;
+            this.label9.Location = new System.Drawing.Point(140, 98);
+            this.label9.Name = "label9";
+            this.label9.Size = new System.Drawing.Size(57, 13);
+            this.label9.TabIndex = 11;
+            this.label9.Text = "Plot mode:";
             // 
             // label5
             // 
@@ -103,21 +188,21 @@
             // 
             // btnExit
             // 
-            this.btnExit.Location = new System.Drawing.Point(270, 65);
+            this.btnExit.Location = new System.Drawing.Point(415, 60);
             this.btnExit.Name = "btnExit";
             this.btnExit.Size = new System.Drawing.Size(80, 25);
             this.btnExit.TabIndex = 6;
-            this.btnExit.Text = "Завершити";
+            this.btnExit.Text = "Exit";
             this.btnExit.UseVisualStyleBackColor = true;
             this.btnExit.Click += new System.EventHandler(this.btnExit_Click);
             // 
             // btnBuild
             // 
-            this.btnBuild.Location = new System.Drawing.Point(270, 35);
+            this.btnBuild.Location = new System.Drawing.Point(415, 30);
             this.btnBuild.Name = "btnBuild";
             this.btnBuild.Size = new System.Drawing.Size(80, 25);
             this.btnBuild.TabIndex = 5;
-            this.btnBuild.Text = "Побудувати";
+            this.btnBuild.Text = "Build";
             this.btnBuild.UseVisualStyleBackColor = true;
             this.btnBuild.Click += new System.EventHandler(this.btnBuild_Click);
             // 
@@ -155,9 +240,9 @@
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F);
             this.label1.Location = new System.Drawing.Point(12, 9);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(400, 15);
+            this.label1.Size = new System.Drawing.Size(390, 15);
             this.label1.TabIndex = 0;
-            this.label1.Text = "Введіть межі графіка [a, b] і кількість точок обох графіків Ne та Ngr";
+            this.label1.Text = "Enter the graph boundaries [a, b] and the number of points Ne and Ngr";
             // 
             // pictureBox1
             // 
@@ -170,13 +255,11 @@
             // 
             // Form1
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(589, 452);
             this.Controls.Add(this.pictureBox1);
             this.Controls.Add(this.panel1);
             this.Name = "Form1";
-            this.Text = "Form1";
+            this.Text = "Graphs: Cartesian and Polar System";
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
@@ -199,5 +282,13 @@
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Label label5;
         private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.ComboBox cmbPlotMode;
+        private System.Windows.Forms.Label label9;
+        private System.Windows.Forms.Label label6;
+        private System.Windows.Forms.TextBox txtParam;
+        private System.Windows.Forms.Label label7;
+        private System.Windows.Forms.ComboBox cmbFunc1;
+        private System.Windows.Forms.Label label8;
+        private System.Windows.Forms.ComboBox cmbFunc2;
     }
 }
